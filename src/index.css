@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light theme (default) */
+:root,
+[data-theme="light"] {
+  --background-muted: #f8fafc;
+  --background-card: #ffffff;
+  --primary: #0f766e;
+  --primary-foreground: #ffffff;
+  --primary-dark: #0d5c56;
+  --primary-light: #14b8a6;
+  --accent: #ea580c;
+  --accent-light: #f97316;
+  --accent-muted: #fed7aa;
+  --foreground: #1e293b;
+  --foreground-muted: #64748b;
+  --border: #e2e8f0;
+  --border-focus: #0f766e;
+}
+
+/* Dark theme — صنفی تعمیرکاران */
+[data-theme="dark"] {
+  --background-muted: #0f1419;
+  --background-card: #1e2329;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --primary-dark: #1d4ed8;
+  --primary-light: #60a5fa;
+  --accent: #f97316;
+  --accent-light: #fb923c;
+  --accent-muted: #c2410c;
+  --foreground: #f1f5f9;
+  --foreground-muted: #94a3b8;
+  --border: #334155;
+  --border-focus: #60a5fa;
+}
+
+@layer base {
+  html {
+    font-family: Vazirmatn, system-ui, sans-serif;
+  }
+  body {
+    background-color: var(--background-muted);
+    color: var(--foreground);
+    min-height: 100vh;
+    margin: 0;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
+
+/* Persian numbers */
+body {
+  font-feature-settings: "ss01", "ss02";
+}
+
+/* RTL utilities */
+[dir="rtl"] {
+  text-align: right;
+}
